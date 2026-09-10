@@ -24,7 +24,7 @@ Accurate dates are critical to our file naming conventions. In the event that ma
 
 # File Types
 
-WPAC Archive materials come in a variety of file types. The sections below specify how contributors should prepare potential materials based on file type. 
+WPAC Archive materials come in a variety of file types. The sections below specify how contributors should prepare potential materials based on those file types. 
 
 ## Text Files 
 
@@ -32,7 +32,7 @@ All text files should be in PDF format and should preserve any notes or comments
 
 ## Data Sets 
 
-Data sets should be preserved in the original file type when/where possible. Functionality of the file/data overrides ease of online preview. 
+Data sets should be preserved in the original file type when/where possible. Functionality of the file/data overrides ease of online preview. Converting an Excel sheet to PDF might seem like a way to enhance viewablity, but doing so makes the data that sheet contains less functional for users. Always preserve originals and protect usability. 
 
 ## Media Files 
 
