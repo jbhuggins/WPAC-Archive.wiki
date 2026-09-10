@@ -18,7 +18,7 @@ Potential [activityProduct] examples:
 * YYYY_MM_DD_conferenceProposal
 * YYYY_MM_DD_workshopNotes
 
-If multiple files or materials have the same date and name contributors should append serialized #’s to the file name. For example, two files named 2013_05_02_workshopNotes would become 2013_05_02_workshopNotes1 and 2013_05_02_workshopNotes2.
+If multiple files or materials have the same date and name contributors should append serialized #’s to the file name. For example, two files named 2013_05_02_workshopNotes would become 2013_05_02_workshopNotes1 and 2013_05_02_workshopNotes2, respectively.
 
 Accurate dates are critical to our file naming conventions. In the event that materials contain multiple, differing dates (a date in the title that differs from metadata date, for example) contributors should use the date embedded in the document itself, i.e., the most/important meaningful date. In other words, prioritize the date listed within the material itself (the date of the meeting, activity, etc.).
 
