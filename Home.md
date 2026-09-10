@@ -1,8 +1,8 @@
-Welcome to the WPAC-Archive wiki! Here you'll find key documentation for the Project along with some description of our goals, principles, and design. 
+Welcome to the WPAC Archive wiki! Here you'll find key documentation for the Project along with some description of our goals and philosophical principles. 
 
 # About 
 
-The WPAC Archive curates extant WPAC materials since its inception in 2015. This project is managed by ARC, a WPAC offshoot launched in 2025 with special interests in the intersections between labor, assessment, and sustainable archive practice. ARC works in partnership with Northeastern’s Digital Scholarship Group, which provides the repository infrastructure necessary to preserve and display WPAC exhibits to the wider community. 
+The WPAC Archive curates extant WPAC materials since the committee's inception in 2015. This project is managed by ARC, a WPAC offshoot launched in 2025 with special interests in the intersections between labor, assessment, and sustainable archive practice. ARC works in partnership with Northeastern’s Digital Scholarship Group (DSG), which provides the repository infrastructure necessary to preserve and display WPAC exhibits to the wider community. 
 
 # Our Philosophy
 
