@@ -1,3 +1,5 @@
+This pages contains scholarly work that informs ARC's approach to curating and maintaining the WPAC Archive Project. 
+***
 <div class="csl-bib-body" style="line-height: 1.35; margin-left: 2em; text-indent:-2em;">
   <div class="csl-entry" style="margin-bottom: 1em;">Boyles, Christina, Anne Cong-Huyen, Carrie Johnston, Jim McGrath, and Amanda Phillips. “Precarious Labor and the Digital Humanities.” <i>American Quarterly</i> 70, no. 3 (2018): 693–700.</div>
   <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Precarious%20Labor%20and%20the%20Digital%20Humanities&amp;rft.jtitle=American%20Quarterly&amp;rft.volume=70&amp;rft.issue=3&amp;rft.aufirst=Christina&amp;rft.aulast=Boyles&amp;rft.au=Christina%20Boyles&amp;rft.au=Anne%20Cong-Huyen&amp;rft.au=Carrie%20Johnston&amp;rft.au=Jim%20McGrath&amp;rft.au=Amanda%20Phillips&amp;rft.date=2018&amp;rft.pages=693-700&amp;rft.spage=693&amp;rft.epage=700&amp;rft.issn=1080-6490"></span><br>
