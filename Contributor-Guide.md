@@ -1,4 +1,6 @@
-This page outlines the workflow and standard operating procedures for contributors preparing materials for inclusion in the WPAC Archive. All files should be subject to a personally identifying information (PII) check and redacted accordingly prior to inclusion in the archive. Unless otherwise noted below all files should also be OCR’d. OCR and PII should be done at the same time, ideally by the same contributor.
+This page outlines the workflow and standard operating procedures for contributors preparing materials for inclusion in the WPAC Archive. All files should be subject to a personally identifying information (PII) check and redacted accordingly prior to inclusion in the archive. Kim Kennedy in the DSG can provide guidance on this.
+
+Unless otherwise noted below all files should also be OCR’d to ensure greater accessibility and online view-ability. OCR and PII should be done at the same time, ideally by the same contributor.
 
 # Naming Conventions
 
@@ -34,6 +36,6 @@ Data sets should be preserved in the original file type when/where possible. Fun
 
 ## Media Files 
 
-Video files (of Zoom meetings, for example) should be preserved in .MOV or .MP4. For audio files, .MP3 is preferred. With file size, the Digital Scholarship Group (DSG), which hosts our materials, recommends 2GB for every 10 minutes. Larger files can be retained as "preservation files." Kim Kennedy in the DSG can assist with this. 
+Video files (of Zoom meetings, for example) should be preserved in .MOV or .MP4. For audio files, .MP3 is preferred. With file size, the DSG recommends 2GB for every 10 minutes. Larger files can be retained as "preservation files." Kim Kennedy in the DSG can assist with this. 
 
 # Associated Files 
