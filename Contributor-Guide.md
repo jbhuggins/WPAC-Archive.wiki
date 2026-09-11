@@ -1,4 +1,4 @@
-This page outlines the workflow and standard operating procedures for contributors preparing materials for inclusion in the WPAC Archive. All files should be subject to a personally identifying information (PII) check and redacted accordingly prior to inclusion in the archive. Kim Kennedy in the DSG can provide guidance on this.
+This page outlines the workflow and standard operating procedures for contributors preparing WPAC materials for inclusion in the Archive. All files should be subject to a personally identifying information (PII) check and redacted accordingly prior to inclusion in the archive. Kim Kennedy in the DSG can provide guidance on this.
 
 Unless otherwise noted below all files should also be OCR’d to ensure greater accessibility and online view-ability. OCR and PII should be done at the same time, ideally by the same contributor.
 
