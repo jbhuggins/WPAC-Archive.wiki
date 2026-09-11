@@ -6,7 +6,7 @@ Unless otherwise noted below all files should also be OCR’d to ensure greater 
 
 File names for all materials regardless of format or type should use this convention: date (in YYYY_MM_DD format) followed by an additional underscore, then activity and product identifiers in lowercase and sentence case, respectively. 
 
-For example, a file containing notes from a WPAC meeting on September 8, 2025 would be named 2025_09_08_mtgNotes. Thinking rhetorically, it might be helpful to consider “activity” and “product” as the exigence and genre/medium for the material(s) in question. 
+For example, a file containing notes (the Product) from a WPAC meeting (the activity) on September 8, 2025 would be named 2025_09_08_mtgNotes. Thinking rhetorically, it might be helpful to consider “activity” and “product” as the exigence and genre/medium for the material(s) in question. 
 
 Potential [activityProduct] examples:
 * YYYY_MM_DD_mtgAgenda
