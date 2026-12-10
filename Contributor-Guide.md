@@ -22,7 +22,15 @@ If multiple files or materials have the same date and name contributors should a
 
 # Date Considerations
 
-Accurate dates are critical to our file naming conventions. In the event that materials contain multiple, differing dates (a date in the title that differs from the metadata date, for example) contributors should use the date embedded in the document itself, i.e., the most/important meaningful date. In other words, prioritize the date listed within the material itself (the date of the meeting, activity, etc.).
+Accurate dates are critical to our file naming conventions.
+
+## Multiple Dates/Conflicting Dates 
+
+In the event that materials contain multiple, differing or conflicting dates (a date in the title that differs from the metadata date, for example) contributors should use the date embedded in the document itself, i.e., the most/important meaningful date. In other words, prioritize the date listed within the material itself (the date of the meeting, activity, etc.).
+
+## No Date/Missing Date
+
+If no date is embedded in the materials, use oldest available metadata date. 
 
 # File Types
 
