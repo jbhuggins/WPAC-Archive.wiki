@@ -22,7 +22,7 @@ If multiple files or materials have the same date and name contributors should a
 
 # Date Considerations
 
-Accurate dates are critical to our file naming conventions.
+Accurate dates are critical to our file naming conventions. Be sure to scrutinize the materials careful and consult other WPAC or ARC contributors when in doubt. 
 
 ## Multiple Dates/Conflicting Dates 
 
