@@ -30,7 +30,7 @@ In the event that materials contain multiple, differing or conflicting dates (a 
 
 ## No Date/Missing Date
 
-If no date is embedded in the materials, use oldest available metadata date. 
+If no date is embedded in the materials or the data is otherwise unavailable or unlisted in the materials, use the oldest available metadata date. 
 
 # File Types
 
