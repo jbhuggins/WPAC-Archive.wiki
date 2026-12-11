@@ -6,6 +6,8 @@ The WPAC Archive curates extant WPAC materials since the committee's inception i
 
 # Our Philosophy
 
+## Labor
+
 ## Archive Theory
 
 ## Caretaking
